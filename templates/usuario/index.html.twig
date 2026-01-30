@@ -1,0 +1,45 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Página do usuário{% endblock %}
+
+{% block body %}
+
+<div class="container mb-5">
+  <article class="box">
+          <section class="section">
+        <article class="media">
+          <figure class="media-left">
+            <p class="image is-128x128">
+              <img src="https://bulma.io/assets/images/placeholders/128x128.png">
+            </p>
+          </figure>
+          <div class="media-content">
+
+            {# Informações do usuário, puxado pelo servidor #}
+            <p class="title is-5">{{ "Nome teste" }}</p>
+            <p class="subtitle is-6">{{ "email teste" }}</p>
+            <p class="subtitle is-6">Departamento: {{ "usuario departmento" }}</p>
+            <p class=""> </p> 
+          
+            {# ---------------------------------------------- #}
+
+          </div>
+        </article>
+      </section>
+  </article>
+</div>
+
+<div class="container">
+    <article class="box">
+            <button class="button is-warning">
+                Editar Informações
+            </button>
+          
+            <button class="button is-danger">
+                Remover Conta
+            </button> 
+    </article>
+
+</div>
+
+{% endblock %}
